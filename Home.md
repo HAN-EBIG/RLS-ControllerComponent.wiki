@@ -1,14 +1,12 @@
 Welcome to the RLS-ControllerComponent wiki!
 
-
-
-Installation:
-
 Prerequisites
 
-- PySerial
-$ sudo pip2 install pyserial
+- PySerial package
+`$ sudo pip2 install pyserial` 
 
 
-- Paho-mqtt
+- Paho-mqtt package
 https://pypi.python.org/pypi/paho-mqtt/1.1#installation
+
+Installation:
